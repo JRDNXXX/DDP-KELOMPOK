@@ -1,0 +1,21 @@
+{
+    "siswa": {
+        "0110226184": {
+            "nim": "0110226184",
+            "nama": "Jordan",
+            "kelas": "1TI01",
+            "aktif": true
+        }
+    },
+    "absensi": {
+        "2026-12-12": {
+            "0110226184": {
+                "nama": "Jordan",
+                "kelas": "1TI01",
+                "status": "Hadir",
+                "keterangan": "hadir",
+                "waktu_catat": "14:49:40"
+            }
+        }
+    }
+}
