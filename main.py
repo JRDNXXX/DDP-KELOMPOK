@@ -25,7 +25,7 @@ def selesai(pesan):
     st.rerun()
 
 
-# Menambah Mahasiswa
+# Menambah Mahasiswa Sederhana
 def tab_siswa(sistem):
     st.subheader("Tambah siswa baru")
     v = st.session_state.setdefault("versi_form", 0)
