@@ -10,7 +10,7 @@ def selesai(pesan):
     st.session_state.pesan = pesan
     st.rerun()
 
-
+# Menambah Mahasiswa
 def tab_siswa(sistem):
     st.subheader("Tambah siswa baru")
     v = st.session_state.setdefault("versi_form", 0)
