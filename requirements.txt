@@ -1,0 +1,4 @@
+# Framework antarmuka web untuk gui.py
+streamlit>=1.35.0 
+# Pengolahan data & dukungan tabel (dataframe)
+pandas>=2.2.0
