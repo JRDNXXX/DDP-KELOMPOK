@@ -2,7 +2,8 @@ import json
 import os
 from datetime import datetime
 from siswa import Siswa
-
+from datetime import datetime, timedelta, timezone
+WIB = timezone(timedelta(hours=7))
 
 class Absensi:
     """Class untuk mengelola daftar siswa, validasi aturan absensi, dan laporan kehadiran."""
@@ -100,7 +101,7 @@ class Absensi:
             "kelas": siswa.kelas,
             "status": status_valid,
             "keterangan": ket_bersih if ket_bersih else "-",
-            "waktu_catat": datetime.now().strftime("%H:%M:%S"),
+            "waktu_catat": datetime.now(WIB).strftime("%H:%M:%S"),
         }
         self.simpan_ke_file()
 
