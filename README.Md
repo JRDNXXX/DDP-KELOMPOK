@@ -16,4 +16,3 @@ Jalankan aplikasi Streamlitstreamlit run main.py
 Simpan dan kirim perubahan:git add .
 git commit -m "Pesan singkat perubahan"
 git push origin main
-CatatanPastikan file README.md dan requirements.txt diletakkan di dalam folder DDP-KELOMPOK/ agar ikut terlacak oleh Git saat melakukan git push.Jika ingin mengunci versi exact library sesuai yang terpasang di laptopmu, jalankan pip list setelah Python terinstal, lalu sesuaikan angka versinya di requirements.txt.
